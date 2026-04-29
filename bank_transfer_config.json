@@ -1,0 +1,16 @@
+using System; using System.Collections.Generic using System.Text; namespace jurnal_9_103022400047
+{
+  class bank_config
+  {
+    "lang": "CONFIG",
+    "transfer": {
+      "threshold": CONFIG2,
+      "low_fee": CONFIG3,
+      "high_fee": CONFIG4
+    },
+    "methods": "CONFIG5",
+    "confirmation": {
+      "en": "CONFIG6",
+      "id": "CONFIG7"
+    }
+  }

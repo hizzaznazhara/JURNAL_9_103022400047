@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("jurnal_9_103022400047")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5163603be46e410cdb2a4e6fd71c6b89c1703ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("jurnal_9_103022400047")]
 [assembly: System.Reflection.AssemblyTitleAttribute("jurnal_9_103022400047")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
